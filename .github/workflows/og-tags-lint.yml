@@ -10,6 +10,9 @@ on:
     paths:
       - '**/*.html'
 
+permissions:
+  contents: read
+
 jobs:
   og-tags:
     name: Verify required OG / Twitter Card meta tags
