@@ -14,6 +14,8 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    # Main-only environment holding ACUOPS_AGENT_PRIVATE_KEY.
+    environment: release-gate
     steps:
       - name: Checkout
         uses: actions/checkout@v4
