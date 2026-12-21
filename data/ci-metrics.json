@@ -1,8 +1,8 @@
 {
   "client_label": "[client-1].acumatica.com",
   "branch": "main",
-  "sha_short": "3698d0f",
-  "run_at_iso": "2026-12-21T03:24:24Z",
+  "sha_short": "5f75c6b",
+  "run_at_iso": "2026-12-21T08:24:44Z",
   "workflow_name": "AcuOps (Heritage Fabrics)",
   "conclusion": "success",
   "categories": [
@@ -44,5 +44,5 @@
     "total": 23
   },
   "source": "studio b. CI \u00b7 verify-result.json",
-  "cached_at_iso": "2026-12-21T06:25:33Z"
+  "cached_at_iso": "2026-12-21T09:15:28Z"
 }
